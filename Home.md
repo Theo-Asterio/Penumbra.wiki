@@ -1,5 +1,7 @@
 ## Disclamer<br/>
-This wiki is not a "how to Blender" or a "how to Photoshop" but will cover how you can import and use your assets with Penumbra.
+This wiki is not a "how to Blender" or a "how to Photoshop" but will cover how to use Penumbra and how you can import and use your assets with it.
+
+This wiki is in really early stage and will be updated to progressively cover all Penumbra's features.
 
 ## Contents
 
@@ -7,16 +9,16 @@ This wiki is not a "how to Blender" or a "how to Photoshop" but will cover how y
   To get started with Penumbra and some other useful modding and posing plugins. Also include how to do most small edits.
 
 - [Edit Mod](Edit-Mod)<br/>
-  WIP
+  Basic settings of the mod.
 
 - [Advanced Editing](Advanced-Editing)<br/>
   In depth explanation of all Advanced Editing tabs.
 
 - [Texture Import/Export](Texture-Import-Export)<br/>
-  WIP
+  *Soon(tm)*
 
-- [Advanced Editing](Material-Editing)<br/>
-  WIP
+- [Material Editing](Material-Editing)<br/>
+  *Soon(tm)*
 
 - [Modpacking with Penumbra](Modpacking)<br/>
   How to use Penumbra to pack your mods (WIP).

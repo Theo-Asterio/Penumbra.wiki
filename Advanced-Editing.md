@@ -43,7 +43,31 @@ All sections work on the same idea: select what will be affected, then stage the
 ### Equipment Paremater Edits (EQP)<br/>
 ![](image/advanced-editing-meta-eqp.png)<br/>
 Used for various visibility interaction between piece of gear.<br/>
-Set the ID of the item and slot to stage the edit, hover each boxes to know what they do.
+Set the ID of the item and slot to stage the edit, hover each boxes to know what they do.<br/>
+
+Note: If an item hides another slot, it will use the metadata of the same ID for that slot. Example: a body ID 6132 hides the legs and whatever item is currently equipped in the leg slot the metadata of legs ID 6132 will be used.
+<details>
+  <summary><strong>Detailed list</strong></summary>
+  <table>
+    <tbody>
+      <tr>
+        <td><b>Head</b></td><td>Enabled</td><td>Hide Scalp</td><td>Hide Hair</td><td>Show Hair Override</td><td>Hide Neck</td><td>Show Necklace</td><td>Unknown 46</td><td>Show Earrings</td><td>Show Earrings (Human)</td><td>Show Earrings(Au Ra)</td><td>Show Ears (Human)</td><td>Show Ears (Miqo'te)</td><td>Show Ears(Au Ra)</td><td>Show Ears(Viera)</td><td>Unknown 54</td><td>Unknown 55</td><td>Show on Hrothgar</td><td>Show on Viera</td><td>Use EVP Table</td>
+      </tr>
+      <tr>
+        <td><b>Body</b></td><td>Enabled</td><td>Hide Waist</td><td>Hide Thigh Pads</td><td>Hide Small Gloves</td><td>Unknown 4</td><td>Hide Medium Gloves</td><td>Hide Large Gloves</td><td>Hide Gorget</td><td>Show Legs</td><td>Show Hands</td><td>Show Head</td><td>Show Necklace</td><td>Show Bracelet</td><td>Show Tail</td><td>Disable Breast Physics</td><td>Use EVP Table</td>
+      </tr>
+      <tr>
+        <td><b>Hands</b></td><td>Enabled</td><td>Hide Elbow</td><td>Hide Forearm</td><td>Unknown 27</td><td>Show Bracelet</td><td>Show Left Ring</td><td>Show Ring Ring</td><td>Unknown 31</td>
+      </tr>
+      <tr>
+        <td><b>Legs</b></td><td>Enabled</td><td>Hide Thigh Pads</td><td>Hide Small Boots</td><td>Hide Medium Boots</td><td>Unknown 20</td><td>Show Foot</td><td>Show Tail</td><td>Unknown 23</td>
+      </tr>
+      <tr>
+        <td><b>Feet</b></td><td>Enabled</td><td>Hide Knees</td><td>Hide Calves</td><td>Hide Ankles</td><td>Unknown 36</td><td>Unknown 37</td><td>Unknown 38</td><td>Unknown 39</td>
+      </tr>
+    </tbody>
+  </table>
+</details>
 
 ### Racial Model Edits (EQDP)<br/>
 ![](image/advanced-editing-meta-eqdp.png)<br/>
@@ -64,6 +88,7 @@ The numbers are as follow:
 - Decal ID
 - VFX ID
 - Sound ID<br/>
+
 The boxes are used to show or hide submeshes depending of their attributes than can be set in the [Model tab](Model-IO).<br/>
 
 **⚠ Accessories have limited usage of that section as follow:**
@@ -133,8 +158,10 @@ You can expand with the `►` arrow to see what is associated to a given asset (
 ## [Models](Model-IO)<br/>
 
 ## [Materials](Material-Editing)<br/>
+*Soon(tm)*<br/>
 
 ## [Textures](Texture-Import-Export)<br/>
+*Soon(tm)*<br/>
 
 ## Shaders<br/>
 WIP<br/>
@@ -142,7 +169,13 @@ Ny's witchcrafting territory.
 
 ## Item Swap<br/>
 ![](image/advanced-editing-item-swaps.png)<br/>
-WIP<br/>
+Used to swap what item a mod replace, as a new mod or as a new option in the current mod.<br/>
+Set the new mod name or the group and option name you want you swap to go, select the slot you want, the item to move and the new targeted item.<br/>
+In case the target item have variants, a warning will show saying the amount of variant that swap will affect and hovering that warning shows the names of them.<br/>
+Penumbra will show all changes that swap will do.<br/>
+**⚠ In case of a mod having dependencies, make sure these are enable in the current collection and tick the box `Use Entire Collection`.**<br/>
+
+The `Between Slots` tab can swap from Hat or any accessory to any accessory since these slots are the only one to not include any part of the body. In case you want to swap an item on the hat slot to an accessory, keep in mind than metadata are a lot more limited on these and the new item could loss some of its original features.
 
 ## Missing Files<br/>
 ![](image/advanced-editing-missing-files.png)<br/>

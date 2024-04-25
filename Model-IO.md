@@ -42,6 +42,19 @@ When present, Penumbra will export all 3 LODs, which is what you're likely seein
 
 ## Authoring
 
+### Limitations
+
+The `.mdl` file format used by FFXIV imposes a number of limitations on the models you create. Below are a few of the notable limits.
+
+- **Materials:** 4 per model, 1 per mesh<br/>
+  A model can reference up to 4 separate materials, with each mesh being able to reference 1 of those 4. Multiple meshes may use the same material. This is a fairly lenient limitation, given how much control materials give you, however you may encounter it if creating mashups from multiple pieces of gear. The only workaround is to modify the materials/textures to reduce the number of materials required.
+- **Attributes:** 32 _unique_ attribute names per model<br/>
+  Two separate sub-mesh using the attribute `atr_hij` will only consume one slot, as the name is the same. You are unlikely to hit this unless adding a significant number of plugin-specific attributes (i.e. for SimpleHeels).
+- **Bones:** 64 weighted bones per mesh<br/>
+  Each mesh within a model has its own bone table, which supports a maximum of 64 mappings. This can be worked around by splitting a mesh into multiple, and ensuring each resulting mesh is mapped to less bones than the limit.
+- **Shape Keys:** 65535 modified indices _per model_<br/>
+  All meshes in a model file share vertex mapping space for shape keys. While 65535 sounds high (it is), it's very easy to hit this limit if you leave body type shape keys (common in some body model dev kits) unbaked. As alluded to, the simplest work around is to bake any shape keys that will not be modified by the game's engine.
+
 ### Attributes
 
 Attributes are imported and exported from glTF as "extras". You can edit these on a per-sub-mesh basis. Only boolean extras with the value of `true` will be considered.
@@ -73,7 +86,8 @@ These settings are based on Blender 4.0. Older versions may have slightly differ
 
 - **Format**<br/>All options should work correctly, however "glTF Separate" is recommended if providing files for debugging purposes.
 - [x] **Include ➔ Data ➔ Custom Properties**<br/>Enable if using custom properties to [author attributes](#attributes).
-- [x] **Mesh ➔ Tangents**<br/>Typically should be enabled. While Penumbra _can_ calculate tangents, it's recommended that you leave that up to blender unless receiving errors.
+- [x] **Data ➔ Mesh ➔ Tangents**<br/>Typically should be enabled. While Penumbra _can_ calculate tangents, it's recommended that you leave that up to blender unless receiving errors.
+- [x] **Data ➔ Mesh ➔ Attributes**<br/>Penumbra uses custom attributes for vertex colours. While Blender does export these as colour by default, keeping this enabled is recommended as a safety net.
 - [ ] **Shape Keys ➔ Optimize Shape Keys ➔ Use Sparse Accessor if better**<br/>**Must** be disabled, or imports will likely fail.
 
 ### Issues & Errors
@@ -98,6 +112,15 @@ There have been (fair) queries as to why we do not use FBX (another commonly use
 If your preferred 3D workspace does not currently support glTF, Blender is free, and able to import and export both glTF and FBX, and as such can be used to convert between the two formats. This is recognised to be clunky, and a more robust solution may be implemented in future - but for now, we're focused on making the glTF output as watertight as possible!
 
 ## Changelog
+**1.0.0.4**
+- export will no longer error out on models with invalid attribute data (it'll warn about it though).
+- exported materials now also utilise specular factor as well as color, which should fix Blender 3.6 export compatibility.
+- export will now use the `_FFXIV_COLOR` custom attribute for vertex colour data. This should result in it still being editable in vertex paint mode, but not visible by default (no more blue skin!).
+- import will also check for the `_FFXIV_COLOR` attribute, falling back to `COLOR_0` if it does not exist.
+- import now uses 32bit floats for normals and UVs.
+- import can now import meshes with multiple primitives. As with multiple submeshes, only the first material will be used - XIV does not support more than one material per mesh.
+- import and export will now correctly clear errors and warnings between runs.
+
 **1.0.0.3**
 - both import and export can now report warnings if non-fatal issues occured.
 - export has a new option that will generate missing bones.<br/>**warning:** this can hide misconfigured skeletons, and leave you with a useless export. only enable for models that you know have broken weighting.
