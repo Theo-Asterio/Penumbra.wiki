@@ -7,7 +7,8 @@ The tabs `File Redirections`, `Meta Manipulations`, `File Swaps` and `Import fro
 From left to right:
 - Select the default option.
 - Refresh the options if the json have been manually edited.
-- Dropdown to select the option currently edited.
+- Dropdown to select the 
+option currently edited.
 
 ## File Redirections<br/>
 Used to tell what game file the mod will replace.<br/>
@@ -30,7 +31,8 @@ A file can have with multiple redirection **but multiple files can not have the 
 You can hover the `used x time(s)` on the right to know in which option(s) that file is used.
 
 ## Meta Manipulations<br/>
-![](image/advanced-editing-meta.png)<br/>
+![Advanced_Editing_Meta](https://github.com/user-attachments/assets/19984312-381b-48d9-b832-acbeae8bb68e)
+<br/>
 - Apply changes for the current option and save them to the json.
 - Revert the current changes.
 - Add from Clipboard to add any manipulations you have copied before (if any).
