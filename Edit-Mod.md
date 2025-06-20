@@ -9,7 +9,7 @@ This tab is used for base settings of the mod, Name, Author, Version, Website, D
 - `Restore From Export` is only available if Penumbra found an export in your `Default Mod Export Directory`. It will restore the mod to the state if was when exported (need to hold your deletion modifier).<br/>
 To rename your mod folder, enter the new name and hit `Rename Mod Directory`.<br/>
 - `Required Features` allows you to define if your mod needs particular features to be used. This can be auto computed with Compute.
-- `Mod Tags` allow you to tag your own mod and be exported with the resulting .pmp.
+- `Mod Tags` allow you to tag your own mod and have the tags be exported with the resulting .pmp.
 
 ## Option's settings<br/>
 ![Edit Mod Options](https://github.com/user-attachments/assets/4f033535-68c7-4e86-8636-6cac05881d57)<br/>
