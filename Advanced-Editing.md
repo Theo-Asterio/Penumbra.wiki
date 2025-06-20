@@ -206,7 +206,7 @@ Control + Right Click on a Green Highlighted Mod will jump to that mod in your P
 *Unavailable due to DT Shader research ongoing.*<br/>
 
 ## Item Swap<br/>
-![](image/advanced-editing-item-swaps.png)<br/>
+![Item Swap](https://github.com/user-attachments/assets/5cabb9fc-7c1b-42bb-bb25-d0e6110f14e5)<br/>
 Used to swap what item a mod replaced, as a new mod or as a new option in the current mod.<br/>
 To item swap modded items, the mod granting the modded item must be **enabled** prior to swapping.<br/>
 Set the new mod name or the group and option name you want you swap to go, select the slot you want, the item to move and the new targeted item.<br/>
@@ -214,7 +214,7 @@ In case the target item have variants, a warning will show saying the amount of 
 Penumbra will show all changes that swap will do.<br/>
 **⚠ In case of a mod having dependencies, make sure these are enable in the current collection and tick the box `Use Entire Collection`.**<br/>
 
-The `Between Slots` tab can swap from Hat or any accessory to any accessory since these slots are the only one to not include any part of the body. In case you want to swap an item on the hat slot to an accessory, keep in mind than metadata are a lot more limited on these and the new item could loss some of its original features.
+The `Between Slots` tab can swap from Hat or any accessory to any accessory or Facewear since these slots are the only one to not include any part of the body. In case you want to swap an item on the hat slot to an accessory, keep in mind than metadata are a lot more limited on these and the new item could loss some of its original features.
 
 ## Missing Files<br/>
 ![](image/advanced-editing-missing-files.png)<br/>
