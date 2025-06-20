@@ -123,17 +123,17 @@ Select the race and what you want to modify to stage the edit, then set the valu
 
 ### Attachment Points (ATCH)<br/>
 ![Attachment_Points](https://github.com/user-attachments/assets/24c121a0-50ff-489f-9125-58dcd5770f03)</br>
-Used to define where an item is located when sheathed or unsheathed relative to a given bone and weapon type.
-Select the race, gender, weapon type, and state you want to modify, then stage the edit to modify coordinates and rotation values.
-Attachment Point types are very large in variety and can be subtly different, for example `Staff`and `Great Staff` cover different weapons.
-Offset Coordinates are effectively the X, Y, Z coordinates to offset the given object by from it's original origin.
-Offset Rotation are Float Values that change the X, Y, and Z rotation of the given object from it's origin. **Not in Degrees.**
-Scale is how large the object should be as listed as a Float value. 1.00 is the default size.
+Used to define where an item is located when sheathed or unsheathed relative to a given bone and weapon type.</br>
+Select the race, gender, weapon type, and state you want to modify, then stage the edit to modify coordinates and rotation values.</br>
+Attachment Point types are very large in variety and can be subtly different, for example `Staff`and `Great Staff` cover different weapons.</br>
+Offset Coordinates are effectively the X, Y, Z coordinates to offset the given object by from it's original origin.</br>
+Offset Rotation are Float Values that change the X, Y, and Z rotation of the given object from it's origin. **Not in Degrees.**</br>
+Scale is how large the object should be as listed as a Float value. 1.00 is the default size.</br>
 
 ### Shape Keys (SHP)<br/>
 ![Shapekeys](https://github.com/user-attachments/assets/b4b4393b-8481-4c56-ba2a-2a4c9f1cd27a)</br>
 Used to define new Shapekeys beyond those found in the Vanilla Game.</br>
-Select the race, gender, ID (optional), and enter a name to create a new Shape Key, stage the edit to edit if it's enabled or disabled.
+Select the race, gender, ID (optional), and enter a name to create a new Shape Key, stage the edit to edit if it's enabled or disabled.</br>
 New Shapekeys must follow the format of shpx_ and are limited to a max of 30 characters in length.</br>
 There can be a maximum of 32 distinct Shapekeys max active, including vanilla Shapekeys due to the game limit being 32.</br>
 Additionally, these Shapekeys are Enabled and Disabled through the checkbox in the right.</br>
