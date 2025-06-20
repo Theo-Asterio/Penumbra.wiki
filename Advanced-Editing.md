@@ -132,6 +132,12 @@ Scale is how large the object should be as listed as a Float value. 1.00 is the 
 
 ### Shape Keys (SHP)<br/>
 ![Shapekeys](https://github.com/user-attachments/assets/b4b4393b-8481-4c56-ba2a-2a4c9f1cd27a)</br>
+Used to define new Shapekeys beyond those found in the Vanilla Game.</br>
+Select the race, gender, ID (optional), and enter a name to create a new Shape Key, stage the edit to edit if it's enabled or disabled.
+New Shapekeys must follow the format of shpx_ and are limited to a max of 30 characters in length.</br>
+There can be a maximum of 32 distinct Shapekeys max active, including vanilla Shapekeys due to the game limit being 32.</br>
+Additionally, these Shapekeys are Enabled and Disabled through the checkbox in the right.</br>
+Shapekeys may be set to be disabled by default or enabled by default in this way.</br>
 
 ### Attributes (ATR)<br/>
 ![Attributes](https://github.com/user-attachments/assets/33901e8a-2494-42f0-be01-8ad5addc66cd)</br>
