@@ -24,3 +24,4 @@ IMC Groups can toggle multiple Attributes and have default Attributes set or dis
 The checkboxes here is to choose the default options enables or not when the mod is freshly installed.<br/>
 Each groups and options can have their own description.<br/>
 Options have priority to solve conflicts.
+Groups also have priority as above.
