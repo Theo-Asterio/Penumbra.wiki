@@ -26,7 +26,8 @@ Texture:
 - `e0730` the item's ID
 - `_sho` slot of the item (in this example, shoes)
 - `_a` *(only for material and textures)* used to identify which material in case there is multiple (`_a` for first material, `_b` for second, etc). Textures usually don't use it for the slot a
-- `_n` *(only for textures)* the type of the texture (diffuse `_d`, normal `_n`, multi `_s` or `_m`)
+- `_n` *(only for textures)* the type of the texture (base `_base`, normal `_norm`, mask `_mask`, id `_id`)
+Older gear will use `_d`, `_n`, and `_m` or `_s` respectively for base, normal, and mask/specular.
 - `.tex` the file extension
 
 Materials use full path to identify the textures they'll use.
