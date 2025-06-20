@@ -5,10 +5,9 @@ Most items have tooltips for more details about what they do.
 The tabs `File Redirections`, `Meta Manipulations`, `File Swaps` and `Import from Screen` have a header allowing one to switch between the different options of the mod.<br/>
 ![](image/advanced-editing-header.png)<br/>
 From left to right:
-- Select the default option.
-- Refresh the options if the json have been manually edited.
-- Dropdown to select the 
-option currently edited.
+- Select the Default Option.
+- Refresh the options if the .json have been manually edited.
+- Dropdown to select the option currently edited.
 
 ## File Redirections<br/>
 Used to tell what game file the mod will replace.<br/>
