@@ -221,5 +221,8 @@ The `Between Slots` tab can swap from Hat or any accessory to any accessory or F
 This tab shows up if you delete a file which still have a redirection set to it. If you deleted it on purpose, hit the `Remove Missing Files from Mod` to free the redirection so you could use it again.
 
 ## Deformers<br/>
-![](image/advanced-editing-missing-files.png)<br/>
-This tab shows up if you delete a file which still have a redirection set to it. If you deleted it on purpose, hit the `Remove Missing Files from Mod` to free the redirection so you could use it again.
+![Deformers](https://github.com/user-attachments/assets/d8ee8399-48df-4a24-ab0e-7647b17c9a9d)<br/>
+Allows for the tweaking of PBD files, which are used for Physics based Bone Deformations.<br/>
+This is generally how the game handles racial scaling between races such as Female Midlander, Roegadyn, Elezen without having them look distorted at their relatively different proportions and heights.<br/>
+Additionally this file is used to handle the scaling when it comes to new bones being added from custom skeletons.<br/>
+The editing allowed by Deformers is rudimentary, requiring an existing pbd but allows for changing scale, translation, rotation along with copying values to new bones provided you can supply the name.
