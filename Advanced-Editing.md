@@ -118,17 +118,27 @@ WIP
 
 ### Racial Scaling Edits (RSP)<br/>
 ![](image/advanced-editing-meta-rsp.png)<br/>
-Used to change how size, tail lenght and burst sliders are affecting a character for a given race.<br/>
+Used to change how size, tail length and burst sliders are affecting a character for a given race.<br/>
 Select the race and what you want to modify to stage the edit, then set the value to whatever you want.
 
 ### Attachment Points (ATCH)<br/>
+![Attachment_Points](https://github.com/user-attachments/assets/24c121a0-50ff-489f-9125-58dcd5770f03)</br>
+Used to define where an item is located when sheathed or unsheathed relative to a given bone and weapon type.
+Select the race, gender, weapon type, and state you want to modify, then stage the edit to modify coordinates and rotation values.
+Attachment Point types are very large in variety and can be subtly different, for example `Staff`and `Great Staff` cover different weapons.
+Offset Coordinates are effectively the X, Y, Z coordinates to offset the given object by from it's original origin.
+Offset Rotation are Float Values that change the X, Y, and Z rotation of the given object from it's origin. **Not in Degrees.**
+Scale is how large the object should be as listed as a Float value. 1.00 is the default size.
 
 ### Shape Keys (SHP)<br/>
+![Shapekeys](https://github.com/user-attachments/assets/b4b4393b-8481-4c56-ba2a-2a4c9f1cd27a)</br>
 
 ### Attributes (ATR)<br/>
+![Attributes](https://github.com/user-attachments/assets/33901e8a-2494-42f0-be01-8ad5addc66cd)</br>
+
 
 ### Global Equipment Parameters (Global EQP)<br/>
-![Global_EQP](https://github.com/user-attachments/assets/7a638501-1b2b-466b-a665-aeaadcfc174e)
+![Global_EQP](https://github.com/user-attachments/assets/7a638501-1b2b-466b-a665-aeaadcfc174e)<br/>
 Used for forcing a given item, ears, or horns visibility regardless of gear.<br/>
 Set the ID of the item you want to never be hidden and slot to stage the edit.<br/>
 If using Always show hats or Always hide ears or Always Hide Horns no ID is required.<br/>
