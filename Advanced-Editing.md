@@ -199,6 +199,9 @@ You can expand with the `►` arrow to see what is associated to a given asset (
 ## [Textures](Texture-Import-Export)<br/>
 *Soon(tm)*<br/>
 
+## [Shaders](Shaders)<br/>
+*Soon(tm)*<br/>
+
 ## Item Swap<br/>
 ![](image/advanced-editing-item-swaps.png)<br/>
 Used to swap what item a mod replaced, as a new mod or as a new option in the current mod.<br/>
