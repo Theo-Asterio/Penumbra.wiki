@@ -219,3 +219,7 @@ The `Between Slots` tab can swap from Hat or any accessory to any accessory or F
 ## Missing Files<br/>
 ![](image/advanced-editing-missing-files.png)<br/>
 This tab shows up if you delete a file which still have a redirection set to it. If you deleted it on purpose, hit the `Remove Missing Files from Mod` to free the redirection so you could use it again.
+
+## Deformers<br/>
+![](image/advanced-editing-missing-files.png)<br/>
+This tab shows up if you delete a file which still have a redirection set to it. If you deleted it on purpose, hit the `Remove Missing Files from Mod` to free the redirection so you could use it again.
