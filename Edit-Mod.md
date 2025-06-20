@@ -21,7 +21,7 @@ Group can be four types:
 - IMC Group: can toggle IMC attributes in Settings without forcing the user to edit them through Advanced Editing.<br/>
 IMC Groups can toggle multiple Attributes and have default Attributes set or disabled.
 
-The checkboxes here is to choose the default options enables or not when the mod is freshly installed.<br/>
-Each groups and options can have their own description.<br/>
+The checkboxes here are to choose the default options that are enabled or not when the mod is freshly installed.<br/>
+Each group and option can have their own description.<br/>
 Options have priority to solve conflicts.<br/>
 Groups also have priority as above.
