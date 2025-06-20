@@ -123,36 +123,36 @@ Select the race and what you want to modify to stage the edit, then set the valu
 ### Attachment Points (ATCH)<br/>
 ![Attachment_Points](https://github.com/user-attachments/assets/24c121a0-50ff-489f-9125-58dcd5770f03)<br/>
 Used to define where an item is located when sheathed or unsheathed relative to a given bone and weapon type.<br/>
-Select the race, gender, weapon type, and state you want to modify.<br/>
-Stage the edit to modify coordinates and rotation values.<br/>
-Offset Coordinates are effectively the X, Y, Z coordinates to offset the given object by from it's original origin.<br/>
-Offset Rotation are Float Values that change the X, Y, and Z rotation of the given object from it's origin. **Not in Degrees.**<br/>
-Scale is how large the object should be as listed as a Float value. 1.00 is the default size.<br/>
+- Select the race, gender, weapon type, and state you want to modify.<br/>
+- Stage the edit to modify coordinates and rotation values.<br/>
+- Offset Coordinates are effectively the X, Y, Z coordinates to offset the given object by from it's original origin.<br/>
+- Offset Rotation are Float Values that change the X, Y, and Z rotation of the given object from it's origin. **Not in Degrees.**<br/>
+- Scale is how large the object should be as listed as a Float value. 1.00 is the default size.<br/>
 
 ### Shape Keys (SHP)<br/>
 ![Shapekeys](https://github.com/user-attachments/assets/b4b4393b-8481-4c56-ba2a-2a4c9f1cd27a)<br/>
 Used to define new Shapekeys beyond those found in the Vanilla Game.<br/>
-Select the race, gender, ID (optional), and enter a name to create a new Shape Key<br/>
-Stage the edit to edit if the Shapekey is enabled or disabled.<br/>
-For these Shapekeys to have any effect, they must be present on the Model itself to be toggled.<br/>
-New Shapekeys must follow the format of shpx_ and are limited to a max of 30 characters in length.<br/>
-There can be a maximum of 32 distinct Shapekeys max active, including vanilla Shapekeys due to the game limit of 32.<br/>
+- Select the race, gender, ID (optional), and enter a name to create a new Shape Key<br/>
+- Stage the edit to edit if the Shapekey is enabled or disabled.<br/>
+- For these Shapekeys to have any effect, they must be present on the Model itself to be toggled.<br/>
+- New Shapekeys must follow the format of shpx_ and are limited to a max of 30 characters in length.<br/>
+- There can be a maximum of 32 distinct Shapekeys max active, including vanilla Shapekeys due to the game limit of 32.<br/>
 
 ### Attributes (ATR)<br/>
 ![Attributes](https://github.com/user-attachments/assets/33901e8a-2494-42f0-be01-8ad5addc66cd)<br/>
 Used to define new Attributes beyond those found in the Vanilla Game.<br/>
-Select the Slot, Gender/Race, ID (optional), and enter a name to create a new Attribute.
-Stage the edit to edit if the given Attribute is enabled or disabled.<br/>
-For these Attributes to have any effect, they must be present on the Model itself to be toggled.<br/>
-These may be added in the Models tab via the Attributes section.
-New Attributes must follow the format of atrx_ and are limited to a max of 30 characters in length.<br/>
-There can be a maximum of 32 distinct Attributes max active, including vanilla Attributes due to the game limit of 32.<br/>
+- Select the Slot, Gender/Race, ID (optional), and enter a name to create a new Attribute.
+- Stage the edit to edit if the given Attribute is enabled or disabled.<br/>
+- For these Attributes to have any effect, they must be present on the Model itself to be toggled.<br/>
+- These may be added in the Models tab via the Attributes section.
+- New Attributes must follow the format of atrx_ and are limited to a max of 30 characters in length.<br/>
+- There can be a maximum of 32 distinct Attributes max active, including vanilla Attributes due to the game limit of 32.<br/>
 
 ### Global Equipment Parameters (Global EQP)<br/>
 ![Global_EQP](https://github.com/user-attachments/assets/7a638501-1b2b-466b-a665-aeaadcfc174e)<br/>
 Used for forcing a given item, ears, or horn visibility regardless of gear.<br/>
-Set the ID of the item you want to never be hidden and slot to stage the edit.<br/>
-If using Always Show Hats or Always Hide Ears or Always Hide Horns no ID is required.<br/>
+- Set the ID of the item you want to never be hidden and slot to stage the edit.<br/>
+- If using Always Show Hats or Always Hide Ears or Always Hide Horns no ID is required.<br/>
 
 ## File Swaps<br/>
 ![](image/advanced-editing-file-swaps.png)<br/>
@@ -222,7 +222,7 @@ This tab shows up if you delete a file which still have a redirection set to it.
 
 ## Deformers<br/>
 ![Deformers](https://github.com/user-attachments/assets/d8ee8399-48df-4a24-ab0e-7647b17c9a9d)<br/>
-- Allows for the tweaking of PBD files, which are used for Physics based Bone Deformations.<br/>
+Allows for the tweaking of PBD files, which are used for Physics based Bone Deformations.<br/>
 - This is generally how the game handles racial scaling between races such as Female Midlander, Roegadyn, Elezen without having them look distorted at their relatively different proportions and heights.<br/>
 - Additionally this file is used to handle the scaling when it comes to new bones being added from custom skeletons.<br/>
 - The editing allowed by Deformers is rudimentary, requiring an existing pbd but allows for changing scale, translation, rotation along with copying values to new bones provided you can supply the name.
