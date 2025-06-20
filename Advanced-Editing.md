@@ -39,6 +39,8 @@ You can hover the `used x time(s)` on the right to know in which option(s) that 
 - Same as before, except than remove all manipulations not present in the clipboard (if the clipboard have at least one valid manipulation).
 - Store all manipulations for that option to the clipboard.
 - Write as a Textools file (.meta).
+- Remove all values in Meta Manipulations that are equal to their Default Values.
+- Import .atch files, this requires the race code in the file path for successful import.
 
 All sections work on the same idea: select what will be affected, then stage the edit with the `+` icon. That will add a new line than can now be edited.
 
