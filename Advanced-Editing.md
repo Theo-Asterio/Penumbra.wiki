@@ -128,9 +128,10 @@ Select the race and what you want to modify to stage the edit, then set the valu
 ### Attributes (ATR)<br/>
 
 ### Global Equipment Parameters (Global EQP)<br/>
+![Global_EQP](https://github.com/user-attachments/assets/7a638501-1b2b-466b-a665-aeaadcfc174e)
 Used for forcing a given item, ears, or horns visibility regardless of gear.<br/>
 Set the ID of the item you want to never be hidden and slot to stage the edit.<br/>
-If using Always show hats or Always hide ears or Always Hide Horns, simply stage the edit with + and ensure you click Apply Changes.<br/>
+If using Always show hats or Always hide ears or Always Hide Horns no ID is required.<br/>
 
 ## File Swaps<br/>
 ![](image/advanced-editing-file-swaps.png)<br/>
