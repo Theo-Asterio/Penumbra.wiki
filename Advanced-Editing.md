@@ -182,10 +182,9 @@ Useful for reducing the current mod size on the disk. By default, Penumbra alrea
 ## Material Reassignment<br/>
 ![](image/advanced-editing-material-reassignment.png)<br/>
 **Only shows up if at least one mdl exists in the mod.**<br/>
-Used mainly for old clothe mods, this tab is to edit which material the models in the mod will use for the skin.<br/>
+Used mainly for old clothing mods, this tab is to edit which material the models in the mod will use for the skin.<br/>
 Select which race/gender you want to edit, then the material suffix (usually `a`, `b` or `bibo`) and hit the `Change Material Suffix`.<br/>
 Alternatively, you can manually edit the material name in the table under and `Save All Changes`.<br/>
-Side note: The `Update Bibo Material` in the edit tab is basically doing a material reassignment for All Races and Genders, from b to bibo.<br/>
 
 ## Import from Screen<br/>
 ![](image/advanced-editing-import-from-screen.png)<br/>
@@ -201,13 +200,10 @@ You can expand with the `►` arrow to see what is associated to a given asset (
 ## [Textures](Texture-Import-Export)<br/>
 *Soon(tm)*<br/>
 
-## Shaders<br/>
-WIP<br/>
-Ny's witchcrafting territory.
-
 ## Item Swap<br/>
 ![](image/advanced-editing-item-swaps.png)<br/>
-Used to swap what item a mod replace, as a new mod or as a new option in the current mod.<br/>
+Used to swap what item a mod replaced, as a new mod or as a new option in the current mod.<br/>
+To item swap modded items, the mod granting the modded item must be **enabled** prior to swapping.<br/>
 Set the new mod name or the group and option name you want you swap to go, select the slot you want, the item to move and the new targeted item.<br/>
 In case the target item have variants, a warning will show saying the amount of variant that swap will affect and hovering that warning shows the names of them.<br/>
 Penumbra will show all changes that swap will do.<br/>
