@@ -186,11 +186,14 @@ Select which race/gender you want to edit, then the material suffix (usually `a`
 Alternatively, you can manually edit the material name in the table under and `Save All Changes`.<br/>
 
 ## Import from Screen<br/>
-![](image/advanced-editing-import-from-screen.png)<br/>
+![Import From Screen](https://github.com/user-attachments/assets/0c7cbe15-beb8-419c-af18-8f72b21e6e01)<br/>
 Used to check game paths and import any model, material, texture and skeleton actually displayed on any actor.<br/>
+Displays the current collection the given Actor is using at the time of entering Import from Screen or last Refresh<br/>
+You can hide all actor names with Control + Clicking the Eye Icon in the corner to toggle Incognito Mode<br/>
 The header is for refreshing the list - this screen doesn't have any auto refresh feature - and to filter it. Hover the various checkboxes and icons for more info.<br/>
 You can expand with the `►` arrow to see what is associated to a given asset (model will shows all used materials, material will show all associated textures and shader) and either export a file or add a copy of that file in the current option of the mod.<br/>
-
+Mods currently active on the selected player in their relevant collection are highlighted in Green in Actual Paths.<br/>
+Control + Right Click on a Green Highlighted Mod will jump to that mod in your Penumbra Mod List and change to it for Advanced Editing.<br/>
 ## [Models](Model-IO)<br/>
 
 ## [Materials](Material-Editing)<br/>
