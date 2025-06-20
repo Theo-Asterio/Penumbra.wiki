@@ -12,13 +12,14 @@ To rename your mod folder, enter the new name and hit `Rename Mod Directory`.<br
 - `Mod Tags` allow you to tag your own mod and be exported with the resulting .pmp.
 
 ## Option's settings<br/>
-![](image/edit-mod-option.png)<br/>
+![Edit Mod Options](https://github.com/user-attachments/assets/4f033535-68c7-4e86-8636-6cac05881d57)<br/>
 Type your group name and hit the `+` to add a new group.<br/>
 Group can be four types:
 - Single Group: Always only one option active.
 - Multi Group: can have multiple options active at once, or none.<br/>
 - Combining Group: can have multiple options active at once, combining them into less toggles for the user, but just as many to edit in Advanced Editing for the creator.<br/> As an example, a mod with 2 checkboxes [A, B], but the 4 different selection states result in None, A, B or AB if both are toggled on.
-- IMC Group: can toggle IMC attributes in Settings without forcing the user to edit them through Advanced Editing.
+- IMC Group: can toggle IMC attributes in Settings without forcing the user to edit them through Advanced Editing.<br/>
+IMC Groups can toggle multiple Attributes and have default Attributes set or disabled.
 
 The checkboxes here is to choose the default options enables or not when the mod is freshly installed.<br/>
 Each groups and options can have their own description.<br/>
