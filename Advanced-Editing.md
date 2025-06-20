@@ -44,7 +44,7 @@ You can hover the `used x time(s)` on the right to know in which option(s) that 
 
 All sections work on the same idea: select what will be affected, then stage the edit with the `+` icon. That will add a new line than can now be edited.
 
-### Equipment Paremater Edits (EQP)<br/>
+### Equipment Parameter Edits (EQP)<br/>
 ![](image/advanced-editing-meta-eqp.png)<br/>
 Used for various visibility interaction between piece of gear.<br/>
 Set the ID of the item and slot to stage the edit, hover each boxes to know what they do.<br/>
@@ -120,6 +120,17 @@ WIP
 ![](image/advanced-editing-meta-rsp.png)<br/>
 Used to change how size, tail lenght and burst sliders are affecting a character for a given race.<br/>
 Select the race and what you want to modify to stage the edit, then set the value to whatever you want.
+
+### Attachment Points (ATCH)<br/>
+
+### Shape Keys (SHP)<br/>
+
+### Attributes (ATR)<br/>
+
+### Global Equipment Parameters (Global EQP)<br/>
+Used for forcing a given item, ears, or horns visibility regardless of gear.<br/>
+Set the ID of the item you want to never be hidden and slot to stage the edit.<br/>
+If using Always show hats or Always hide ears or Always Hide Horns, simply stage the edit with + and ensure you click Apply Changes.<br/>
 
 ## File Swaps<br/>
 ![](image/advanced-editing-file-swaps.png)<br/>
