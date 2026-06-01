@@ -30,7 +30,7 @@ A file can have with multiple redirection **but multiple files can not have the 
 You can hover the `used x time(s)` on the right to know in which option(s) that file is used.
 
 ## Meta Manipulations<br/>
-![Advanced_Editing_Meta](https://github.com/user-attachments/assets/19984312-381b-48d9-b832-acbeae8bb68e)
+![Advanced_Editing_Meta](https://github.com/user-attachments/assets/5e3868bb-8cda-4a75-8e0e-741d7e98cc5d)
 <br/>
 - Apply changes for the current option and save them to the json.
 - Revert the current changes.
